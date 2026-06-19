@@ -1,0 +1,94 @@
+# ==========================================
+# Verilog / VLSI Project Ignore File
+# ==========================================
+
+# Simulation Executables
+*.out
+*.exe
+*.sim
+*.bin
+
+# Icarus Verilog
+*.vvp
+
+# GTKWave
+*.vcd
+*.fst
+*.ghw
+
+# ModelSim / QuestaSim
+transcript
+vsim.wlf
+modelsim.ini
+work/
+*.mti
+
+# Vivado
+*.jou
+*.log
+*.str
+*.cache
+*.hw
+*.ip_user_files
+*.runs
+*.sim
+*.xpr
+*.xsa
+
+# Vivado Generated Directories
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+# Quartus
+db/
+incremental_db/
+output_files/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python (if used for report generation)
+__pycache__/
+*.pyc
+
+# PDF Backup Files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fdb_latexmk
+
+# Generated Reports (Optional)
+reports/generated/
+
+# Generated Waveforms
+waveforms/generated/
+
+# Coverage Files
+coverage/
+*.cov
+
+# Synthesis Checkpoints
+*.dcp
+
+# Timing Reports Generated Automatically
+*.rpx
+
+# Backup Files
+*~
